@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Fight Scene Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> <!-- Added Google Font -->
+    <script type="importmap">
+      {
+        "imports": {
+          "./characters.js": "./characters.js"
+        }
+      }
+    </script>
+    <script type="module" src="./script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Fight Scene Generator</h1>
+
+        <div class="selectors">
+            <div class="selector">
+                <label for="character1">Character 1:</label>
+                <select id="character1"></select>
+                <input type="text" id="custom-character1" placeholder="Or type a custom fighter">
+            </div>
+            <div class="selector">
+                <label for="character2">Character 2:</label>
+                <select id="character2"></select>
+                <input type="text" id="custom-character2" placeholder="Or type a custom fighter">
+            </div>
+        </div>
+
+        <div class="preferences">
+            <h2>Preferences</h2>
+            <div class="preference-item">
+                <input type="checkbox" id="include-dialogue" checked>
+                <label for="include-dialogue">Include Dialogue</label>
+            </div>
+            <div class="preference-item">
+                <label for="violence-level">Violence Level:</label>
+                <input type="range" id="violence-level" min="1" max="6" value="4">
+                <span id="violence-value">Intense</span>
+            </div>
+            <div class="preference-item">
+                <label for="length-slider">Length:</label>
+                <input type="range" id="length-slider" min="1" max="5" value="4">
+                <span id="length-value">Very Long</span>
+            </div>
+            <div class="preference-item">
+                <label for="winner-select">Who Wins?</label>
+                <select id="winner-select">
+                    <option value="">AI Decides</option>
+                    <option value="character1">Character 1</option>
+                    <option value="character2">Character 2</option>
+                </select>
+            </div>
+            <!-- Add more preferences here if needed -->
+        </div>
+
+        <button id="generate-button">Generate Fight Scene</button>
+
+        <div id="fight-scene-output">
+            <p>Select two characters and click 'Generate' to see them fight!</p>
+        </div>
+    </div>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

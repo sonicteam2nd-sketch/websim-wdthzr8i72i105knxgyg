@@ -1,0 +1,277 @@
+body {
+    font-family: 'Roboto', sans-serif; /* Using Roboto */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align items to the top */
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f7f6; /* Slightly lighter, modern background */
+    padding: 20px;
+    box-sizing: border-box;
+    line-height: 1.6; /* Improved base line height */
+    color: #333; /* Darker base text color */
+}
+
+.container {
+    background-color: #ffffff; /* White container */
+    padding: 30px; /* Increased padding */
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Stronger, softer shadow */
+    text-align: center;
+    max-width: 700px; /* Slightly wider max width */
+    width: 100%;
+    margin-top: 20px; /* Added margin top */
+    margin-bottom: 20px; /* Added margin bottom */
+}
+
+h1 {
+    color: #1a2a3a; /* Darker blue for headings */
+    margin-bottom: 30px; /* Increased margin */
+    font-size: 2em; /* Larger H1 */
+    letter-spacing: 0.8px;
+    font-weight: 700; /* Bold font weight */
+}
+
+h2 {
+    color: #3a4a5a; /* Slightly lighter than H1 */
+    margin-top: 30px; /* Increased margin */
+    margin-bottom: 20px; /* Increased margin */
+    font-size: 1.6em; /* Larger H2 */
+    border-bottom: 2px solid #cfd8dc; /* Thicker, lighter border */
+    padding-bottom: 10px;
+    font-weight: 700; /* Bold font weight */
+}
+
+.selectors {
+    display: flex;
+    flex-direction: column; /* Stack dropdowns on mobile */
+    gap: 25px; /* Increased gap */
+    margin-bottom: 30px; /* Increased margin */
+    align-items: center;
+}
+
+.selector {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%; /* Full width on mobile */
+    max-width: 320px; /* Limit width on larger screens */
+    text-align: left; /* Align text left within selector */
+    gap: 10px; /* Added gap to separate select and input */
+}
+
+label {
+    margin-bottom: 10px; /* Increased margin */
+    font-weight: 700; /* Bold labels */
+    color: #555; /* Slightly lighter text for labels */
+    font-size: 1.1em; /* Slightly larger labels */
+}
+
+select, input[type="text"] {
+    padding: 12px 15px; /* Increased padding */
+    border: 1px solid #b0bec5; /* Slightly darker border */
+    border-radius: 6px; /* More rounded borders */
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #eceff1; /* Light gray background for select/input */
+    transition: border-color 0.3s ease; /* Smooth transition */
+}
+
+select {
+    -webkit-appearance: none; /* Remove default dropdown arrow */
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%233a4a5a%22%20d%3D%22M287%2C114.7L159.3%2C242.5c-8.3%2C8.3-21.7%2C8.3-30%2C0L5%2C114.7c-8.3-8.3-8.3-21.7%2C0-30c8.3-8.3%2C21.7-8.3%2C30%2C0l119.7%2C119.7L257%2C84.7c8.3-8.3%2C21.7-8.3%2C30%2C0C295.3%2C93%2C295.3%2C106.5%2C287%2C114.7z%22%2F%3E%3C%2Fsvg%3E'); /* Darker arrow */
+    background-repeat: no-repeat;
+    background-position: right 15px center; /* Adjust arrow position */
+    background-size: 14px auto; /* Adjust arrow size */
+    cursor: pointer;
+    transition: border-color 0.3s ease, background-color 0.3s ease; /* Smooth transition */
+}
+
+input[type="text"] {
+    cursor: text;
+    background-image: none; /* Ensure no arrow on text input */
+}
+
+select:focus, input[type="text"]:focus {
+    outline: none;
+    border-color: #3498db; /* Blue border on focus */
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.4); /* Softer shadow on focus */
+}
+
+.preferences {
+    margin-bottom: 30px; /* Increased margin */
+    padding: 25px; /* Increased padding */
+    border: 1px solid #b0bec5; /* Light gray border */
+    border-radius: 8px; /* More rounded borders */
+    background-color: #eceff1; /* Light gray background */
+    text-align: left;
+}
+
+.preference-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px; /* Increased margin */
+    flex-wrap: wrap; /* Allow items to wrap on small screens */
+}
+
+.preference-item:last-child {
+    margin-bottom: 0; /* Remove bottom margin from last item */
+}
+
+.preference-item label {
+    margin-bottom: 0;
+    margin-right: 15px; /* Increased space */
+    font-weight: 400; /* Normal weight for preference labels */
+    color: #333;
+    flex-shrink: 0;
+    font-size: 1em; /* Reset font size */
+}
+
+.preference-item input[type="checkbox"] {
+    margin-right: 10px; /* Increased margin */
+    transform: scale(1.3); /* Slightly larger checkbox */
+    accent-color: #3498db; /* Blue checkbox */
+}
+
+.preference-item input[type="range"] {
+    flex-grow: 1;
+    max-width: 250px; /* Slightly wider slider limit */
+    margin-right: 12px; /* Increased margin */
+    -webkit-appearance: none; /* Remove default styles */
+    appearance: none;
+    height: 10px; /* Adjust height */
+    background: #b0bec5; /* Light gray track */
+    outline: none;
+    opacity: 0.8; /* Slightly less transparent by default */
+    transition: opacity .2s ease, background-color .2s ease; /* Smooth transitions */
+    border-radius: 5px;
+}
+
+.preference-item input[type="range"]:hover {
+    opacity: 1;
+}
+
+.preference-item input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 24px; /* Thumb size */
+    height: 24px; /* Thumb size */
+    border-radius: 50%; /* Circular thumb */
+    background: #3498db; /* Blue thumb */
+    cursor: pointer;
+    margin-top: -7px; /* Center thumb vertically */
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25); /* Stronger thumb shadow */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+.preference-item input[type="range"]::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #3498db;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.preference-item input[type="range"]::-webkit-slider-runnable-track {
+    height: 10px;
+    background: #b0bec5;
+    border-radius: 5px;
+}
+
+.preference-item input[type="range"]::-moz-range-track {
+    height: 10px;
+    background: #b0bec5;
+    border-radius: 5px;
+}
+
+.preference-item span {
+    font-size: 1.1em; /* Slightly larger value display */
+    color: #555;
+    min-width: 90px; /* Give span more minimum width */
+    text-align: right; /* Align value to the right */
+    font-weight: 700; /* Make value stand out */
+}
+
+button {
+    background-color: #e74c3c; /* Red color for 'Fight' */
+    color: white;
+    padding: 15px 30px; /* Increased padding */
+    border: none;
+    border-radius: 8px; /* More rounded corners */
+    font-size: 1.3em; /* Larger font */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease, box-shadow 0.3s ease; /* Add shadow transition */
+    margin-bottom: 30px; /* Increased margin */
+    width: 100%; /* Full width on mobile */
+    max-width: 400px; /* Wider max width */
+    letter-spacing: 1px; /* Increased letter spacing */
+    font-weight: 700; /* Bold button text */
+    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.3); /* Red shadow */
+}
+
+button:hover {
+    background-color: #c0392b; /* Darker red on hover */
+    transform: translateY(-3px); /* More pronounced lift effect */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25); /* Stronger shadow on hover */
+}
+
+button:active {
+     transform: translateY(0); /* Press down effect */
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+    color: #666;
+}
+
+#fight-scene-output {
+    margin-top: 30px; /* Increased margin */
+    padding: 25px; /* Increased padding */
+    border: 1px solid #b0bec5; /* Light gray border */
+    border-radius: 8px; /* More rounded corners */
+    background-color: #fff; /* White background for output */
+    text-align: left;
+    white-space: pre-wrap; /* Preserve line breaks from AI */
+    line-height: 1.8; /* Increased line height for readability */
+    color: #333;
+    min-height: 150px; /* Ensure output area has a minimum height */
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05); /* Subtle inner shadow */
+    overflow-x: auto; /* Add scroll for wide content */
+}
+
+#fight-scene-output p {
+    margin: 0;
+    line-height: inherit; /* Inherit line height from parent */
+    color: inherit; /* Inherit color from parent */
+}
+
+/* Responsive adjustments */
+@media (min-width: 600px) {
+    .selectors {
+        flex-direction: row; /* Side-by-side on larger screens */
+        justify-content: center;
+        gap: 40px; /* More space between dropdowns */
+    }
+
+    .selector {
+        width: 100%; /* Ensure selectors take up space */
+        max-width: 300px; /* Keep max width consistent */
+    }
+
+    .preference-item {
+        flex-wrap: nowrap; /* Prevent wrapping in preference items on larger screens */
+    }
+
+    .preference-item input[type="range"] {
+        flex-grow: 0; /* Don't let slider grow too much */
+    }
+}
